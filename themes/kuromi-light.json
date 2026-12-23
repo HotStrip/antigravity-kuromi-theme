@@ -1,0 +1,52 @@
+{
+  "id": "kuromi-light",
+  "label": "Kuromi",
+  "mode": "light",
+  "seeds": {
+    "background": "#f8f3fc",
+    "foreground": "#24192e",
+    "primary": "#9333ea",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#7e22ce",
+    "sidebar": "#f1e8f8",
+    "card": "#ffffff",
+    "homeGlow": "#f472b638",
+    "border": "#9333ea24",
+    "cardBorder": "#c084fc42",
+    "link": "#db2777",
+    "success": "#059669",
+    "warning": "#d97706",
+    "error": "#e11d48",
+    "sidebarStrong": "#e9dcf4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#9333ea55",
+    "cardBorderStrong": "#db277755"
+  },
+  "syntax": {
+    "comment": "#847296",
+    "punctuation": "#5f4c73",
+    "property": "#be185d",
+    "deleted": "#e11d48",
+    "inserted": "#059669",
+    "tag": "#db2777",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#047857",
+    "attrName": "#7e22ce",
+    "builtin": "#0e7490",
+    "operator": "#db2777",
+    "variable": "#24192e",
+    "attrValue": "#047857",
+    "keyword": "#9333ea",
+    "function": "#c026d3",
+    "className": "#b45309",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kuromi-home-light.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

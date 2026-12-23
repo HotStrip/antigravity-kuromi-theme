@@ -1,0 +1,52 @@
+{
+  "id": "kuromi-dark",
+  "label": "Kuromi",
+  "mode": "dark",
+  "seeds": {
+    "background": "#000000",
+    "foreground": "#f3ecf9",
+    "primary": "#f472b6",
+    "primaryForeground": "#1a0c18",
+    "codeForeground": "#dfafff",
+    "sidebar": "#070709",
+    "card": "#111016",
+    "homeGlow": "#c084fc2e",
+    "border": "#a855f730",
+    "cardBorder": "#f472b62e",
+    "link": "#f9a8d4",
+    "success": "#6ee7b7",
+    "warning": "#fcd34d",
+    "error": "#fb7185",
+    "sidebarStrong": "#000000",
+    "cardStrong": "#181520",
+    "borderStrong": "#c084fc66",
+    "cardBorderStrong": "#f472b666"
+  },
+  "syntax": {
+    "comment": "#8c7a9e",
+    "punctuation": "#c4b5d6",
+    "property": "#f9a8d4",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f472b6",
+    "constant": "#fcd34d",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#d8b4fe",
+    "builtin": "#67e8f9",
+    "operator": "#f472b6",
+    "variable": "#f3ecf9",
+    "attrValue": "#86efac",
+    "keyword": "#c084fc",
+    "function": "#f9a8d4",
+    "className": "#fde68a",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kuromi-home-dark.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
